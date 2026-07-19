@@ -1,0 +1,8 @@
+# Build directories
+build*/
+
+# Autotools/configure artifacts
+config.log
+
+# OS files
+.DS_Store
