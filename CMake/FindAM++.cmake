@@ -7,11 +7,11 @@
 
 set(AM++_DEFINITIONS "")
 
-find_path(AM++_INCLUDE_DIR am++.hpp
-	  HINTS ${AM++_INCLUDEDIR} ${AMPP_ROOT}/am++ )
+find_path(AM++_INCLUDE_DIR am++/am++.hpp
+	  HINTS ${AM++_INCLUDEDIR} ${AMPP_ROOT}/include ${AMPP_ROOT} )
 
-find_library(AM++_LIBRARY NAMES am++ libam++ 
-	     HINTS ${AM++_LIBRARYDIR} ${AMPP_ROOT}/src )
+find_library(AM++_LIBRARY NAMES ampp am++ libampp libam++
+	     HINTS ${AM++_LIBRARYDIR} ${AMPP_ROOT}/lib ${AMPP_ROOT}/src )
 
 set(AM++_LIBRARIES ${AM++_LIBRARY} )
 set(AM++_INCLUDE_DIRS ${AM++_INCLUDE_DIR}/ )

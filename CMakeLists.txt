@@ -25,7 +25,7 @@
 #                                                                        #
 # For more information about CMake, see http://www.cmake.org             #
 ##########################################################################
-cmake_minimum_required(VERSION 2.6.0 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.15 FATAL_ERROR)
 project(PBGL)
 
 set(PBGL_VERSION 2.0)
@@ -50,9 +50,11 @@ find_package(Boost 1.52.0 REQUIRED
   COMPONENTS thread system random)
 include_directories(${Boost_INCLUDE_DIRS})
 
-# Find libNBC
+# Find libNBC (optional)
 find_package(libNBC QUIET)
-include_directories(${libNBC_INCLUDE_DIRS})
+if(libNBC_FOUND)
+  include_directories(${libNBC_INCLUDE_DIRS})
+endif()
 
 # Find libCDS
 find_package(libCDS REQUIRED)

@@ -7,10 +7,10 @@
 
 set(libCDS_DEFINITIONS "")
 
-find_path(LIBCDS_INCLUDE_DIR init.hpp
-	  HINTS ${LIBCDS_INCLUDEDIR} ${LIBCDS_ROOT} )
+find_path(LIBCDS_INCLUDE_DIR cds/init.h
+	  HINTS ${LIBCDS_INCLUDEDIR} ${LIBCDS_ROOT}/include ${LIBCDS_ROOT} )
 
-find_library(LIBCDS_LIBRARY NAMES cds libcds 
+find_library(LIBCDS_LIBRARY NAMES cds libcds cds_d libcds_d cds-s_d
 	     HINTS ${LIBCDS_LIBRARYDIR} ${LIBCDS_ROOT}/lib )
 
 set(libCDS_LIBRARIES ${LIBCDS_LIBRARY} )

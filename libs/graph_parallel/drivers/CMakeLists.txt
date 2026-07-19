@@ -114,7 +114,7 @@ macro(pbgl_add_target TESTNAME)
     COMPILE_FLAGS "${MPI_CXX_INCLUDE_FLAGS}")
 endmacro(pbgl_add_target)
 
-pbgl_add_target(graph_stats)
+#pbgl_add_target(graph_stats)  # source file missing from repo
 pbgl_add_target(mis_family)
 pbgl_add_target(tc_family)
 pbgl_add_target(bfs_family)
